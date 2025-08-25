@@ -1,0 +1,423 @@
+  </div>
+</body>
+</html
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Not Through - GTA 娱乐帮会</title>
+  <!-- 引入赛博朋克风格字体（Google Fonts） -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500&display=swap" rel="stylesheet">
+  <style>
+    /* 全局样式重置 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      /* 赛博朋克故障风基础 */
+      position: relative;
+    }
+
+    /* 赛博朋克核心色调：深色底 + 霓虹光效 */
+    body {
+      font-family: 'Rajdhani', sans-serif; /* 科技感正文字体 */
+      background: #0a0a1a; /* 深宇宙黑底 */
+      color: #e0e0ff;
+      line-height: 1.7;
+      /* 背景网格纹理（赛博朋克标志性元素） */
+      background-image: 
+        linear-gradient(rgba(0, 255, 255, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 255, 0.1) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* 头部样式：赛博朋克霓虹Banner */
+    header {
+      /* 替换为赛博朋克风格Banner图（建议含霓虹光、未来城市元素） */
+      background: url('https://img2.baidu.com/it/u=948027878,3082806012&fm=253&app=138&f=JPEG?w=1280&h=800') no-repeat center center / cover;
+      text-align: center;
+      padding: 120px 0;
+      border-bottom: 2px solid #00ffff;
+      /* 叠加霓虹光效层 */
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.5), 0 0 40px rgba(0, 255, 255, 0.3);
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 10, 26, 0.7); /* 暗化遮罩，突出文字 */
+      z-index: 1;
+    }
+
+    header h1 {
+      font-family: 'Orbitron', sans-serif; /* 赛博朋克科技标题字体 */
+      font-size: 56px;
+      color: #00ffff;
+      text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #0066ff;
+      margin-bottom: 15px;
+      z-index: 2;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      font-size: 24px;
+      color: #ff00ff;
+      text-shadow: 0 0 8px #ff00ff, 0 0 15px #cc00cc;
+      z-index: 2;
+    }
+
+    /* 导航栏：赛博朋克霓虹按钮风 */
+    nav {
+      background: #121230;
+      padding: 15px 0;
+      border-bottom: 1px solid #ff00ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #e0e0ff;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 8px 16px;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+      /* 霓虹 hover 效果 */
+    }
+
+    nav a:hover {
+      color: #00ffff;
+      border-color: #00ffff;
+      box-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+    }
+
+    /* 主要内容容器：赛博朋克卡片式布局 */
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 50px;
+      background: rgba(18, 18, 48, 0.8); /* 半透明深色卡片 */
+      padding: 30px;
+      border-radius: 8px;
+      border: 1px solid #00ffff;
+      /* 霓虹边框光效 */
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.4), inset 0 0 10px rgba(0, 255, 255, 0.2);
+    }
+
+    section h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #ff00ff;
+      /* 标题霓虹下划线 */
+      padding-bottom: 10px;
+      border-bottom: 2px solid rgba(255, 0, 255, 0.5);
+      text-shadow: 0 0 8px #ff00ff;
+    }
+
+    section p {
+      margin-bottom: 15px;
+      font-size: 19px;
+      /* 文字轻微霓虹感 */
+      text-shadow: 0 0 2px rgba(0, 255, 255, 0.5);
+    }
+
+    section p strong {
+      color: #00ffff;
+      text-shadow: 0 0 6px #00ffff;
+    }
+
+    /* 图片展示：赛博朋克相框效果 */
+    .image-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 20px;
+    }
+
+    .image-box .img-wrapper {
+      position: relative;
+      border: 1px solid #00ffff;
+      border-radius: 6px;
+      /* 图片霓虹边框 */
+      box-shadow: 0 0 12px rgba(0, 255, 255, 0.5);
+      overflow: hidden;
+    }
+
+    .image-box img {
+      width: 320px;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      transition: all 0.3s ease;
+      filter: contrast(1.2) saturate(1.3); /* 增强赛博朋克色彩对比度 */
+    }
+
+    .image-box .img-wrapper:hover img {
+      transform: scale(1.08);
+      filter: contrast(1.4) saturate(1.5);
+    }
+
+    /* 图片悬停时添加故障风效果 */
+    .image-box .img-wrapper:hover::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -5px;
+      width: 105%;
+      height: 100%;
+      background: rgba(255, 0, 255, 0.1);
+      transform: skewX(-2deg);
+      z-index: 1;
+      animation: glitch 0.5s linear;
+    }
+
+    @keyframes glitch {
+      0% { transform: skewX(-2deg); }
+      50% { transform: skewX(2deg); }
+      100% { transform: skewX(-2deg); }
+    }
+
+    /* 加入按钮：赛博朋克霓虹按钮 */
+    .join-btn {
+      display: block;
+      width: 220px;
+      height: 55px;
+      line-height: 55px;
+      text-align: center;
+      background: #121230;
+      color: #00ffff;
+      text-decoration: none;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 18px;
+      font-weight: bold;
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Not Through - GTA 娱乐帮会</title>
+  <style>
+    /* 全局样式重置，简化默认样式差异 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #111; /* 深色背景，契合 GTA 风格 */
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* 头部样式 */
+    header {
+      background: url('https://img1.baidu.com/it/u=3447923543,1552925792&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=1733.jpg ') no-repeat center center / cover; /* 替换为帮会相关的 banner 图 */
+      text-align: center;
+      padding: 100px 0;
+    }
+
+    header h1 {
+      font-size: 48px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    }
+
+    header p {
+      font-size: 20px;
+      margin-top: 10px;
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    }
+
+    /* 导航栏样式（可选，若有更多页面可扩展） */
+    nav {
+      background-color: #222;
+      padding: 10px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav li {
+      margin: 0 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* 主要内容区域样式 */
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      background-color: #1a1a1a;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      color: #007bff; /* 突出标题颜色 */
+    }
+
+    section p {
+      margin-bottom: 10px;
+      text-indent: 2em; /* 段落首行缩进 */
+    }
+
+    /* 图片展示区域样式 */
+    .image-box {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+    }
+
+    .image-box img {
+      width: 300px;
+      height: auto;
+      margin: 10px;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .image-box img:hover {
+      transform: scale(1.05);
+    }
+
+    /* 按钮样式（比如加入帮会按钮） */
+    .join-btn {
+      display: block;
+      width: 200px;
+      height: 50px;
+      line-height: 50px;
+      text-align: center;
+      background-color: #007bff;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      margin: 30px auto;
+      transition: background-color 0.3s ease;
+    }
+
+    .join-btn:hover {
+      background-color: #0056b3;
+    }
+
+    /* 页脚样式 */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #222;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 头部区域 -->
+  <header>
+    <h1>Not Through</h1>
+    <p>GTA 娱乐帮会，开启独特战局之旅，在洛圣都书写属于NT帮会的糖逼故事，这里是魔怔人与休闲玩家的<strong>旅途休息站(ꐦÒ‸Ó)</strong></p >
+  </header>
+
+  <!-- 导航栏（示例，可根据实际需求调整） -->
+  <nav>
+    <ul>
+      <li><a href=" ">关于我们</a ></li>
+      <li><a href="#activities">帮会活动</a ></li>
+      <li><a href="#gallery">精彩瞬间</a ></li>
+      <li><a href="#join">加入我们</a ></li>
+    </ul>
+  </nav>
+
+  <!-- 主要内容容器 -->
+  <div class="container">
+    <!-- 关于帮会 section -->
+    <section id="about">
+      <h2>关于 Not Through 帮会</h2>
+      <p>欢迎来到 <strong>Not Through</strong>，这里是 GTA 玩家的欢乐聚集地！我们专注于打造独特的战局娱乐玩法，抛开枯燥的任务流程，用创意和默契点燃洛圣都的每一寸土地。</p >
+      <p>不管你是喜欢紧张刺激的载具追逐，还是偏爱脑洞大开的角色扮演，亦或是享受团队协作完成趣味挑战，也不论你是专注于精英的速通魔怔人，还是喜欢养老的休闲玩家，在我们帮会都能找到属于你的快乐。加入我们，一起改写洛圣都的 “游戏规则”，让每一场战局都成为难忘的回忆！在 <strong>Rockstar Games</strong>里搜索Not through即可</p >
+      <p><strong>708660993</strong>帮会的QQ专属群聊，没有唯一哦</p>
+    </section>
+
+    <!-- 帮会活动 section -->
+    <section id="activities">
+      <h2>丰富帮会活动</h2>
+      <p>✅ <strong>怼怼乐</strong>：告别常规赛道！驾驶阴间载具疯狂撞击所有人！！！</p >
+      <p>✅ <strong>团队生存战斗</strong>：有仇报仇，有怨报怨</p >
+      <p>✅ <strong>“搞怪” 抢劫模拟等其他活动</strong>：不按套路的 “抢劫” 玩法！</p >
+      <p>✅ <strong>暗杀高价值目标</strong>：是的，悄悄地将敌方高价值目标解决了吧！</p >
+      <p>✅ <strong>战局藏车活动</strong>  载具就在你眼皮子底下
+    </section>
+
+    <!-- 精彩瞬间 gallery section -->
+    <section id="gallery">
+      <h2>精彩瞬间</h2>
+      <div class="image-box">
+        <img src="https://img2.baidu.com/it/u=3485464778,462142086&fm=253&app=138&f=JPEG?w=1280&h=800">
+        <img src="https://img1.baidu.com/it/u=107354206,3127245447&fm=253&app=138&f=JPEG?w=1280&h=800">
+        <img src="https://img1.baidu.com/it/u=2297869674,1280584681&fm=253&app=138&f=JPEG?w=1280&h=800">
+      </div>
+    </section>
+
+    <!-- 加入我们 section -->
+<section id="join">
+  <h2>加入 Not Through</h2>
+  <p>想和我们一起在洛圣都 “搞事情”？不管你是萌新想找组织，还是老玩家想换个欢乐玩法，只要热爱 GTA 娱乐互动，都欢迎加入！</p>
+  <!-- https://socialclub.rockstargames.com/crews/not/?crewtype=opencrews&sort=membercount -->
+  <a href="https://socialclub.rockstargames.com/crews" class="join-btn" target="_blank">立即加入帮会</a> 
+</section>
+  </div>
+
+  <!-- 页脚区域 -->
+  <footer>
+    <p>&copy; 2025 Not Through 帮会 版权所有</p >
+  </footer>
+
+  <script>
+    // 这里可以添加一些简单的交互逻辑，比如点击图片放大预览（示例）
+    const images = document.querySelectorAll('.image-box img');
+    images.forEach(img => {
+      img.addEventListener('click', () => {
+        const overlay = document.createElement('div');
+        overlay.style.position = 'fixed';
+        overlay.style.top = '0';
+        overlay.style.left = '0';
+        overlay.style.width = '100%';
+        overlay.style.height = '100%';
+        overlay.style.backgroundColor = 'rgba(0,0,0,0.8)';
+        overlay.style.display = 'flex 
+           
+</body>
+
+</html>
